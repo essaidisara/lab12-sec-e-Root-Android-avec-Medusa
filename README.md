@@ -181,7 +181,7 @@ frida -D emulator-5556 -f owasp.mstg.uncrackable1 -l bypass_root.js
 [+] Bypass File.exists: /system/bin/su
 ```
 
-<img width="455" height="379" alt="image" src="https://github.com/user-attachments/assets/c32d2209-5a26-437a-8835-2d7afcd249be" />
+<img width="508" height="367" alt="image" src="https://github.com/user-attachments/assets/d69a4cc3-bae7-4b81-90be-876502a649a2" />
 
 
 ---
@@ -217,10 +217,10 @@ setTimeout(function () {
 ### Lancer avec les deux scripts
 
 ```bash
-frida -D emulator-5556 -f owasp.mstg.uncrackable2 -l bypass_root.js -l bypass_native.js
+frida -D emulator-5556 -f owasp.mstg.uncrackable1 -l bypass_root.js -l bypass_native.js
 ```
 
-<img width="422" height="406" alt="image" src="https://github.com/user-attachments/assets/a03bbec2-d963-4510-bb4f-2cecd39a0288" />
+<img width="413" height="407" alt="image" src="https://github.com/user-attachments/assets/214f47dc-91d9-4cc9-ba28-ccfcfe1dc180" />
 
 
 ---
